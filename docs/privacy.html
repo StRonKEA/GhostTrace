@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GhostTrace — Gizlilik Politikası / Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px;
+    font: 16px/1.65 -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #1d2330; background: #fbfcfe; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e9ef; background: #14171d; }
+    a { color: #7cc4ff; }
+    code { background: #232833; }
+    th, td { border-color: #333a46; }
+  }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 2em 0 .5em; }
+  h3 { font-size: 1.05rem; margin: 1.5em 0 .4em; }
+  p, li { max-width: 72ch; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: .95rem; }
+  th, td { border: 1px solid #d7dce4; padding: 8px 10px; text-align: left; vertical-align: top; }
+  code { background: #eef1f6; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  blockquote { margin: 1em 0; padding: .6em 1em; border-left: 3px solid #3b82f6; background: rgba(59,130,246,.08); }
+  hr { border: 0; border-top: 1px solid #d7dce4; margin: 2em 0; }
+</style>
+</head>
+<body>
+<h1 id="ghosttrace-gizlilik-politikasi">GhostTrace — Gizlilik Politikası</h1>
+<p><strong>Yürürlük tarihi:</strong> 10 Aralık 2026 <strong>Sürüm:</strong> 1.0.0</p>
+<blockquote>Bu belge, Chrome Web Store'un hassas veri işleyen eklentiler için zorunlu tuttuğu gizlilik politikasıdır. Yayımlanmış bir adrese konulmalı ve o adres Geliştirici Panosu'na girilmelidir.</blockquote>
+<hr>
+<h2 id="ozet">Özet</h2>
+<p><strong>GhostTrace hiçbir veriyi cihazınızın dışına göndermez. Site ve üçüncü taraf istatistik geçmişi varsayılan olarak kapalıdır; yalnızca siz açarsanız cihazınızda tutulur.</strong></p>
+<p>Eklenti tarayıcınızdan dışarıya tek bir ağ isteği bile atmaz. Sunucumuz yoktur, hesap yoktur, analitik yoktur, telemetri yoktur, reklam kodu yoktur. Eklentinin temel işlevi, sizin belirlediğiniz kurallara göre <strong>verinizi kendi cihazınızda silmektir</strong>. İsteğe bağlı yerel istatistikler aşağıda açıklanmıştır.</p>
+<hr>
+<h2 id="1-eristigimiz-veriler-ve-nedeni">1. Eriştiğimiz veriler ve nedeni</h2>
+<p>GhostTrace'in işi veri silmek olduğu için, silmesi gereken veriye erişmesi gerekir. Veriler temizlik, koruma kuralları ve yerel durum/istatistik gösterimi için işlenir:</p>
+<table><thead><tr><th>Veri</th><th>Neden erişiliyor</th></tr></thead><tbody><tr><td>Çerezler</td><td>İzin verilmeyen sitelerin çerezlerini bulup silmek için</td></tr><tr><td>Tarayıcı geçmişi</td><td>İzin verilmeyen sitelerin adreslerini geçmişten silmek için</td></tr><tr><td>İndirme kayıtları</td><td><code>chrome://downloads</code> listesindeki kayıtları silmek için — <strong>diskteki dosyalarınıza dokunulmaz</strong></td></tr><tr><td>Site depolaması</td><td>localStorage, IndexedDB, Service Worker, Cache Storage ve OPFS artıklarını silmek için</td></tr><tr><td>Açık sekmeler</td><td>Hangi sekmenin kapandığını ve aynı siteden başka sekme kalıp kalmadığını anlamak için</td></tr></tbody></table>
+<p>Bu verilerin hiçbiri <strong>okunup bir yere gönderilmez</strong>. Örneğin çerezlerin <strong>değeri</strong> hiçbir zaman arayüze bile çıkarılmaz; yalnızca adı, alan adı ve uzunluğu gösterilir.</p>
+<h2 id="2-cihazinizda-saklananlar">2. Cihazınızda saklananlar</h2>
+<p><strong>Varsayılan olarak diske yazılanlar</strong> (<code>chrome.storage.local</code>):</p>
+<ul><li>Beyaz liste kurallarınız ve ayarlarınız</li><li>Toplam sayaçlar (kaç çerez silindi gibi)</li></ul>
+<p><strong>Yalnızca siz açarsanız saklanan istatistik geçmişi</strong> (aynı yerel depoda):</p>
+<ul><li>Site geçmişi: alan adı, veri silinen temizlik işlemi sayacı ve son kayıt zamanı</li><li>Üçüncü taraf geçmişi: alan adı, görülme sayacı ve son kayıt zamanı</li></ul>
+<p>Bu iki seçenek varsayılan olarak kapalıdır. Bu kayıtlarda tam URL, sayfa yolu, sayfa içeriği, çerez değeri veya şifre tutulmaz. Üçüncü tarafın hangi sitede görüldüğü istatistik geçmişine yazılmaz. Kayıtlar seçtiğiniz saklama süresine göre tutulur; istatistik geçmişini arayüzden temizleyebilirsiniz.</p>
+<p><strong>Diske YAZILMAYANLAR</strong> (<code>chrome.storage.session</code> — tarayıcıyı kapattığınızda silinir):</p>
+<ul><li>Teşhis günlükleri</li><li>Hangi sitede hangi üçüncü tarafla karşılaşıldığının haritası</li><li>Açık sekme haritası, keşfedilmiş origin'ler (protokol, host ve port) ve son görülme zamanları</li><li>Depolama kullanım tahminleri, son temizlik sonuçları ve yeniden deneme sayaçları</li></ul>
+<p><strong>İsteğe bağlı geliştirici teşhisi:</strong> Varsayılan olarak kapalıdır. Açılırsa günlüklerin bir kopyası yerel eklenti deposunda tarayıcı yeniden başlatmalarından sonra da saklanır: en fazla 5.000 kayıt, 2 MiB ve 7 gün. Site adları ve işlem ayrıntıları içerebilir. Kapatılması kalıcı kopyayı siler; günlük temizleme ve dışa aktarma bu kayıtları da kapsar.</p>
+<p>Bekleyen temizlik hedefleri ayrıca <code>chrome.alarms</code> adlarında tutulur. Manuel devam işlerinde URL yolu ve sorgusu saklanmaz; hedef host veya origin saklanır. İstatistik geçmişini temizlemek bekleyen temizlik işlerini ve bütün oturum kayıtlarını silmez.</p>
+<p>Bu ayrım bilinçlidir ve kodda zorlanır: oturum deposu bir şekilde kullanılamazsa eklenti bu bilgileri <strong>diske yazmak yerine tutmaktan vazgeçer</strong>. Bu oturum verileri, yukarıdaki isteğe bağlı istatistik geçmişinden ayrıdır.</p>
+<p>Hiçbir veri cihazınızdan çıkmaz — senkronizasyon (<code>chrome.storage.sync</code>) dahi kullanılmaz.</p>
+<h2 id="3-ag-iletisimi">3. Ağ iletişimi</h2>
+<p><strong>Yoktur.</strong> Eklenti çalışma zamanında hiçbir adrese bağlanmaz. Alan adı çözümlemesi için gereken Public Suffix List verisi paketin içine gömülüdür, indirilmez. Uzaktan kod çalıştırılmaz; tüm kod paketin içindedir ve incelenebilir.</p>
+<h2 id="4-veri-paylasimi">4. Veri paylaşımı</h2>
+<h3 id="korumanin-sinirlari">Korumanın sınırları</h3>
+<p>GhostTrace yerel tarayıcı izlerini azaltır; anonimlik veya güvenli disk silme garantisi vermez. Sunucu kayıtlarını, IP adresini, hesap etkinliğini ve tarayıcı parmak izini ortadan kaldırmaz. URL parametresi temizliği sayfa açıldıktan sonra yapılır; ilk istekte gönderilmiş bilgiyi geri alamaz. Keşfedilemeyen site depolamaları kalabilir. Korunan/açık siteler temizlik kurallarına göre atlanır. İndirilen dosyalar silinmez. Gösterilen alan kazancı tahminidir.</p>
+<p>GhostTrace hiçbir veriyi:</p>
+<ul><li>satmaz,</li><li>üçüncü taraflara aktarmaz,</li><li>eklentinin tek amacı dışında kullanmaz,</li><li>kredi değerlendirmesi veya borç verme amacıyla kullanmaz.</li></ul>
+<p>İsteğe bağlı istatistik geçmişi dahil tüm veriler cihazınızda kalır.</p>
+<h2 id="5-i-stege-bagli-izinler">5. İsteğe bağlı izinler</h2>
+<p>Aşağıdaki izinler <strong>varsayılan olarak istenmez</strong>; yalnızca ilgili özelliği siz açarsanız sorulur ve istediğiniz zaman geri alabilirsiniz:</p>
+<ul><li><code>privacy</code> — Gizlilik Sertleştirme bölümü (üçüncü taraf çerezleri, ağ tahmini, arama önerileri, bağlantı tıklama izleme ve WebRTC IP politikası gibi tarayıcı ayarlarını kapatmak için)</li><li><code>contextMenus</code> — sağ tık menüsü girdileri</li></ul>
+<h2 id="6-cocuklarin-gizliligi">6. Çocukların gizliliği</h2>
+<p>GhostTrace çocuklar dahil hiçbir kullanıcının verisini cihaz dışına göndermez. Yukarıdaki yerel saklama tercihleri tüm kullanıcılar için geçerlidir.</p>
+<h2 id="7-degisiklikler">7. Değişiklikler</h2>
+<p>Bu politika değişirse yürürlük tarihi güncellenir ve değişiklik eklenti deposunda yayımlanır. Veri işleme davranışını değiştiren bir güncelleme yapılırsa, sürüm notlarında açıkça belirtilir.</p>
+<h2 id="8-i-letisim">8. İletişim</h2>
+<p>Sorularınız ve bildirimleriniz için: [GitHub Issues](https://github.com/StRonKEA/GhostTrace/issues)</p>
+<hr>
+<h1 id="ghosttrace-privacy-policy">GhostTrace — Privacy Policy</h1>
+<p><strong>Effective date:</strong> 10 December 2026 <strong>Version:</strong> 1.0.0</p>
+<h2 id="summary">Summary</h2>
+<p><strong>GhostTrace sends no data off your device. Site and third-party statistics history are disabled by default and stored locally only if you enable them.</strong></p>
+<p>The extension makes no outbound network requests whatsoever. There is no server, no account, no remote analytics, no telemetry, and no advertising code. Its main function is to <strong>delete your data on your own device</strong>, according to rules you define. Optional local statistics are described below.</p>
+<h2 id="1-data-we-access-and-why">1. Data we access, and why</h2>
+<p>Because the extension's job is deletion, it must reach the data it deletes. Data is processed for cleanup, protection rules, and local status/statistics displays:</p>
+<table><thead><tr><th>Data</th><th>Why it is accessed</th></tr></thead><tbody><tr><td>Cookies</td><td>To find and delete cookies belonging to sites not on your whitelist</td></tr><tr><td>Browsing history</td><td>To remove URLs of non-whitelisted sites from history</td></tr><tr><td>Download records</td><td>To clear entries in <code>chrome://downloads</code> — <strong>files on your disk are never touched</strong></td></tr><tr><td>Site storage</td><td>To clear localStorage, IndexedDB, Service Workers, Cache Storage and OPFS remnants</td></tr><tr><td>Open tabs</td><td>To detect when a tab closes and whether another tab for the same site remains</td></tr></tbody></table>
+<p>None of this is read and transmitted anywhere. Cookie <strong>values</strong>, for instance, are never even shown in the interface — only name, domain and length.</p>
+<h2 id="2-what-is-stored-on-your-device">2. What is stored on your device</h2>
+<p><strong>Written to disk by default</strong> (<code>chrome.storage.local</code>):</p>
+<ul><li>Your whitelist rules and settings</li><li>Aggregate counters (such as how many cookies were deleted)</li></ul>
+<p><strong>Statistics history stored only if you enable it</strong> (in the same local storage):</p>
+<ul><li>Site history: domain name, count of cleanup operations that deleted data, and last record time</li><li>Third-party history: domain name, observation count, and last record time</li></ul>
+<p>Both options are disabled by default. These records contain no full URLs, page paths, page contents, cookie values, or passwords. Third-party statistics history does not record which site a third party appeared on. Records follow your selected retention period; you can clear statistics history in the interface.</p>
+<p><strong>Never written to disk</strong> (<code>chrome.storage.session</code> — cleared when you close the browser):</p>
+<ul><li>Diagnostic logs in the default mode</li><li>Open-tab maps, discovered origins (scheme, host and port) and last-seen times</li><li>Storage estimates, recent cleanup results and retry counters</li></ul>
+<p>Pending cleanup targets are also stored in <code>chrome.alarms</code> names. Manual continuation jobs retain the host or origin, not URL paths or queries. Clearing statistics does not cancel pending cleanup jobs or erase all session records.</p>
+<ul><li>The map of which third parties were seen on which sites</li></ul>
+<p>This separation is deliberate and enforced in code: if session storage is somehow unavailable, the extension <strong>stops keeping this information rather than writing it to disk</strong>. This session data is separate from the optional statistics history described above.</p>
+<p><strong>Optional developer diagnostics:</strong> the Logs page has an off-by-default developer switch. When enabled, all diagnostic levels are also saved to local extension storage across browser restarts (up to 5,000 entries, 2 MiB and seven days). Entries can include site names, timestamps, pending alarm targets and operation/error details. Retention is applied on writes, reads and worker bootstrap; an inactive browser cannot run expiration cleanup. Turning the mode off removes the persistent archive. Clear Logs removes both copies; exporting logs includes the retained archive. Abrupt termination can lose the most recent buffered entries. This mode records API results, not forensic proof of disk erasure.</p>
+<p>No data leaves your device — not even browser sync (<code>chrome.storage.sync</code>) is used.</p>
+<h2 id="3-network-communication">3. Network communication</h2>
+<p>GhostTrace reduces local browser traces; it does not guarantee anonymity or secure disk erasure. Server logs, IP addresses, account activity and browser fingerprints are outside its cleanup scope. URL cleanup cannot undo data sent in the initial request. On browsers supporting the Navigation API, the top-frame URL cleaner also handles same-document history changes, preserving history state and non-tracking parameters. It updates the current history entry, not every past browser-history record. Undiscovered storage may remain, protected/open sites follow cleanup rules, downloaded files remain on disk, and space savings are estimates.</p>
+<p><strong>None.</strong> The extension connects to no address at runtime. The Public Suffix List data needed for domain resolution is bundled inside the package, not downloaded. No remote code is executed; all code ships in the package and can be inspected.</p>
+<h2 id="4-data-sharing">4. Data sharing</h2>
+<p>GhostTrace does not sell, transfer to third parties, use for purposes unrelated to its single purpose, or use for creditworthiness or lending purposes — any data. All data, including optional statistics history, stays on your device.</p>
+<h2 id="5-optional-permissions">5. Optional permissions</h2>
+<p>These are <strong>not requested by default</strong>; they are requested only if you enable the corresponding feature, and you may revoke them at any time:</p>
+<ul><li><code>privacy</code> — the Privacy Hardening section (to turn off browser settings such as third-party cookies, network prediction, search suggestions, hyperlink auditing, and WebRTC IP handling)</li><li><code>contextMenus</code> — right-click menu entries</li></ul>
+<h2 id="6-children-s-privacy">6. Children's privacy</h2>
+<p>GhostTrace sends no user's data off the device, including children's data. The local storage preferences described above apply to all users.</p>
+<h2 id="7-changes">7. Changes</h2>
+<p>If this policy changes, the effective date is updated and the change is published in the extension's repository. Any update that changes data-handling behaviour will be stated explicitly in the release notes.</p>
+<h2 id="8-contact">8. Contact</h2>
+<p>Questions and support: [GitHub Issues](https://github.com/StRonKEA/GhostTrace/issues)</p>
+</body>
+</html>
