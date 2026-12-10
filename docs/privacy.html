@@ -9,21 +9,22 @@
   body { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px;
     font: 16px/1.65 -apple-system, "Segoe UI", Roboto, sans-serif;
     color: #1d2330; background: #fbfcfe; }
-  @media (prefers-color-scheme: dark) {
-    body { color: #e6e9ef; background: #14171d; }
-    a { color: #7cc4ff; }
-    code { background: #232833; }
-    th, td { border-color: #333a46; }
-  }
   h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 8px; }
   h2 { font-size: 1.25rem; margin: 2em 0 .5em; }
   h3 { font-size: 1.05rem; margin: 1.5em 0 .4em; }
   p, li { max-width: 72ch; }
   table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: .95rem; }
   th, td { border: 1px solid #d7dce4; padding: 8px 10px; text-align: left; vertical-align: top; }
-  code { background: #eef1f6; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  code { background: #eef1f6; color: #1d2330; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
   blockquote { margin: 1em 0; padding: .6em 1em; border-left: 3px solid #3b82f6; background: rgba(59,130,246,.08); }
   hr { border: 0; border-top: 1px solid #d7dce4; margin: 2em 0; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e9ef; background: #14171d; }
+    a { color: #7cc4ff; }
+    code { background: #232833; color: #e6e9ef; }
+    th, td { border-color: #333a46; }
+    hr { border-top-color: #333a46; }
+  }
 </style>
 </head>
 <body>
